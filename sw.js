@@ -1,4 +1,4 @@
-const CACHE_NAME = 'calma-app-v1';
+const CACHE_NAME = 'calma-app-v2';
 const ARQUIVOS = ['index.html', 'style.css', 'app.js', 'mascote.jpg', 'sons/rain_noise.mp3', 
     'sons/brown_noise.mp3', 'sons/waves_noise.mp3'];
 self.addEventListener('install', evento => {
